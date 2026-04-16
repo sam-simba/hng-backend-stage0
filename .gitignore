@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+.env
+
+# Ignore specific documentation files
+"Backend Wizards Insts.docx"
+"~$ckend Wizards Insts.docx"
+*.docx
+~$*.docx
